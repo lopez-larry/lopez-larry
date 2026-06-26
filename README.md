@@ -1,5 +1,20 @@
 <img src="assets/banner.png" alt="Larry Lopez GitHub Banner" width="100%">
 
+```mermaid
+block
+  columns 3
+  A["Software Engineering"]
+  B["AI/ML"]
+  C["Data Engineering"]
+
+  block:group1:3
+    columns 3
+    D["Python"]
+    E["Databricks"]
+    F["GitHub Actions"]
+  end
+```
+
 <!--
 
 ## Hi there 👋
