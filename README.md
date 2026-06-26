@@ -1,5 +1,8 @@
 <img src="assets/banner.png" alt="Larry Lopez GitHub Banner" width="100%">
 
+
+
+<!--
 ```mermaid
 block
   columns 3
@@ -15,7 +18,6 @@ block
   end
 ```
 
-<!--
 
 ## Hi there 👋
 **lopez-larry/lopez-larry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
